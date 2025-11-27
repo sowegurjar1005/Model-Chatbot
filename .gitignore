@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.local
+.DS_Store
+*.log
+chat_history.json
+.vscode/
+.idea/
+dist/
+build/
+.turbo/
+*.swp
+*.swo
+*~
+.cache/
