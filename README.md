@@ -22,7 +22,7 @@ A modern web-based chatbot interface that allows users to generate and compare r
 
 1. **Clone or navigate to the project directory:**
    ```bash
-   cd demo\ groq
+   cd folder_name
    ```
 
 2. **Install dependencies:**
